@@ -1,0 +1,6 @@
+print("Abduraxmon")
+print(23+34)
+print('salom ','meni ','ismim Abduraxmon ',sep='obs')
+print('man maktabdaman', "man dars qildim" )
+print("man /o marsdaman")
+print("man /o marsdaman")
